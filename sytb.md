@@ -22,5 +22,5 @@ datei="$1"
 min="$2"
 max="$3"
 
-awk -F',' -v min="$min" -v max="$max" '$3 >= min && $3 <= max { print $0 }' "$datei"
+awk -F',' -v min="$min" -v max="$max" '$3 >= min && $3 <= max { print $0 }' "$datei" 
 
