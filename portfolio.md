@@ -41,4 +41,22 @@ Es ist eine durchgehende Linie, und durch die prägnante Farbe bleibt es direkt 
 ![alt text](image-4.png)
 ### Oh weit entfernt von allem Glanz dieses ganzen Portfolios steht dies Bild als das geringste da. Welcher Tand und welcher Wahn ist dies? Mein Geist vermag nicht zu ergründen, warum ein Mensch nach solchem Gesetz greifen sollte. Eben darum fand mein suchendes Auge auch keine einzige edle Marke von Rang, die ein solches Logo trüge. Eine wahre Schmach vor dem Angesicht der Kunst – und eine Kränkung für die Schönheit selbst in aller Welt.
 
-![]()
+# Aufgabe 2 
+
+## Welche Medien brechen eines oder mehrere Gesetze 
+
+ ![alt text](image-9.png)
+
+### Das Gesetz der Nähe und der Prägnanz.
+### Es wirkt nicht Einheitlich das Quadrat fühlt sich nicht rein passend an.
+
+
+# 2.Bild
+![alt text](image-10.png)
+### Gesetz der Symmetrie, Kontinuität und der Prägnanz wird gebrochen.
+### Trotzdem wirkt es sehr elegant die hohe Prestige des Logo wird deutlich sichtbar.
+
+# 3.Bild 
+![alt text](image-11.png)
+### Bricht Gesetz der Prägnanz und der Kontinuität
+### Wirkt dynamisch und Modern. Weder schlecht noch sehr gut.
